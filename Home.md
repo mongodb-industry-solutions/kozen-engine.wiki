@@ -2,7 +2,7 @@
 
 A comprehensive, enterprise-grade platform for creating dynamic pipelines that combine Infrastructure as Code (IaC), automated testing, and data analytics. Built with TypeScript and designed for extensibility, Kozen Engine enables seamless infrastructure deployment, multi-type testing execution, and comprehensive data collection with MongoDB Chart visualization.
 
-![alt](https://github.com/mongodb-industry-solutions/kozen-engine/blob/main/docs/images/banner.jpg)
+![Kozen](https://github.com/mongodb-industry-solutions/kozen-engine/blob/main/docs/images/banner.jpg)
 
 ## 🎯 Overview
 
