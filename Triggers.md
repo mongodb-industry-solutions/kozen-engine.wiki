@@ -69,6 +69,14 @@ Install Kozen in your project.
 ```shell
 npm install @mongodb-solution-assurance/kozen
 ```
+Check Kozen documentation in CLI mode
+```shell
+npx kozen --action=help
+```
+Check Trigger Tool documentation within Kozen 
+```shell
+npx kozen --action=trigger:help
+```
 
 ### 2) Start the service
 Start Kozen with your environment file. This launches the change stream watcher.
