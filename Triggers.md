@@ -62,7 +62,7 @@ Quick checklist:
 - Fill `.env` with `KOZEN_TRIGGER_*` settings.
 - Start the service (see step 2 below) and verify logs.
 
-🚀 ## Simple Demo: Step by Step
+## 🚀 Simple Demo: Step by Step
 
 ### 1) Install
 Install Kozen in your project.
