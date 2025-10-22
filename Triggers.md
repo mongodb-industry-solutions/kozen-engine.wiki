@@ -238,7 +238,8 @@ Confirm startup and see event logs when changes occur in the target collection.
 
 **Note:** These logs are produced by the native logger available as `tools.assistant.logger`, which is passed into your handlers via the `tools` parameter. The output format and verbosity are controlled by the environment variables `KOZEN_LOG_LEVEL` and `KOZEN_LOG_TYPE`; you can adjust them to other supported options as needed. Using this logger is optional you can substitute `console.log` however, the recommended approach is to use Kozen’s native logger because it is optimized for structured output, correlation via `flow`, and common operational use cases.
 
-## 🚀 Steps to Install and Execute Kozen Using Bun
+## 🚀 Kozen with Bun
+
 Here is a summary of the steps provided to run Kozen using Bun instead of Node.js:
 
 1. **Install Bun**: Use `curl` to fetch and install Bun by running:
@@ -249,7 +250,7 @@ Here is a summary of the steps provided to run Kozen using Bun instead of Node.j
    ```bash
    source ~/.bash_profile
    ```
-   (This step ensures Bun is correctly initialized and accessible in your terminal.)
+   This step ensures Bun is correctly initialized and accessible in your terminal.
 
 3. **Verify Bun installation**: Check if Bun is installed successfully:
    ```bash
