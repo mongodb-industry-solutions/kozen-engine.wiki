@@ -1,4 +1,4 @@
-# 🚀 Getting Started with Kozen: Installation and Usage Guide
+# 🚀 Installation and Usage Guide
 
 Kozen is a modern and versatile tool developed by MongoDB Solution Assurance that simplifies and automates development workflows. It is compatible with both **Node.js** and **Bun**, offering developers the flexibility to choose their preferred runtime. 
 
