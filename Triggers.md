@@ -237,3 +237,32 @@ Confirm startup and see event logs when changes occur in the target collection.
 ```
 
 **Note:** These logs are produced by the native logger available as `tools.assistant.logger`, which is passed into your handlers via the `tools` parameter. The output format and verbosity are controlled by the environment variables `KOZEN_LOG_LEVEL` and `KOZEN_LOG_TYPE`; you can adjust them to other supported options as needed. Using this logger is optional you can substitute `console.log` however, the recommended approach is to use Kozen’s native logger because it is optimized for structured output, correlation via `flow`, and common operational use cases.
+
+## 🚀 Steps to Install and Execute Kozen Using Bun
+Here is a summary of the steps provided to run Kozen using Bun instead of Node.js:
+
+1. **Install Bun**: Use `curl` to fetch and install Bun by running:
+   ```bash
+   curl -fsSL https://bun.sh/install | bash
+   ```
+2. **Load Bun into your shell**: Update your shell environment by running:
+   ```bash
+   source ~/.bash_profile
+   ```
+   (This step ensures Bun is correctly initialized and accessible in your terminal.)
+
+3. **Verify Bun installation**: Check if Bun is installed successfully:
+   ```bash
+   bun --version
+   ```
+
+4. **Globally add Kozen executable**: Install Kozen globally using Bun:
+   ```bash
+   bun add -g @mongodb-solution-assurance/kozen
+   ```
+
+5. **Execute Kozen**: Run Kozen with a specific action and environment file:
+   ```bash
+   bun x @mongodb-solution-assurance/kozen --action=trigger:start --envFile=/home/user/.env
+   ```
+This will trigger the desired operation in Kozen based on the configuration indicated in the `.env` file. 
