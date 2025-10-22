@@ -6,21 +6,6 @@ This guide will cover how to install Kozen globally and locally, improve the str
 
 ---
 
-## 🎯 Table of Contents
-
-1. [Why Use Kozen?](#why-use-kozen)  
-2. [Using Kozen with Node.js](#using-kozen-with-nodejs)  
-   - [Global Installation](#global-installation-nodejs)  
-   - [Local Installation](#local-installation-nodejs)  
-3. [Using Kozen with Bun](#using-kozen-with-bun)  
-   - [Global Installation](#global-installation-bun)  
-   - [Local Installation](#local-installation-bun)  
-4. [📝 Environment Files Explained](#environment-files-explained)  
-5. [Best Practices](#best-practices)  
-6. [Conclusion](#conclusion)
-
----
-
 ## 🎯 Why Use Kozen?
 
 Kozen empowers developers by automating repetitive tasks, simplifying configuration management, and providing consistent execution workflows. By integrating Kozen into your toolkit, you gain:
