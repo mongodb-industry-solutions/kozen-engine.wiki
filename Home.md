@@ -42,15 +42,6 @@ Kozen enables following Dependency Injection (DI) and Inversion of Control (IoC)
 
 ---
 
-## 📦 Multi-Interface Application Development
-
-Kozen empowers developers to create Jenkins-style applications that support CLI, REST, and AI-based interfaces like **AI MCP** for interacting with LLMs. The modular design ensures applications and tools are customizable while remaining straightforward to implement.
-
-Refer to examples in files like `bin/pipeline.ts` or `bin/kozen.ts` to build CLI applications or explore the extensibility model for REST/MCP interfaces. Import required modules from the following package:
-`@mongodb-solution-assurance/kozen`.
-
----
-
 ## 🖥️ CLI Interactions
 
 Below are examples of how to interact with **Kozen** through its **CLI interface**:
@@ -132,6 +123,14 @@ An example configuration file (`cfg/config.json`) for pipeline execution:
   ]
 }
 ```
+---
+
+## 📦 Multi-Interface Application Development
+
+Kozen empowers developers to create Jenkins-style applications that support CLI, REST, and AI-based interfaces like **AI MCP** for interacting with LLMs. The modular design ensures applications and tools are customizable while remaining straightforward to implement.
+
+Refer to examples in files like `bin/pipeline.ts` or `bin/kozen.ts` to build CLI applications or explore the extensibility model for REST/MCP interfaces. Import required modules from the following package:
+`@mongodb-solution-assurance/kozen`.
 
 ---
 
