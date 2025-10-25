@@ -51,15 +51,8 @@ An example configuration file (`cfg/config.json`) for pipeline execution:
   "project": "demo",
   "stack": "dev",
   "modules": [
-    "pipeline",
-    "template",
-    "secret",
-    "logger",
-    {
-      "path": "/home/user/modules",
-      "target": "myCustomModule",
-      "name": "mytool"
-    }
+     "load": [ "logger", "secret", "trigger", "pipeline", "template"],
+     "path": "/home/user/kozen/modules"
   ]
 }
 ```
