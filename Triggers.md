@@ -78,14 +78,7 @@ Check Trigger Tool documentation within Kozen
 npx kozen --action=trigger:help
 ```
 
-### 2) Start the service
-Start Kozen with your environment file. This launches the change stream watcher.
-
-```shell
-npx kozen --action=trigger:start --envFile=/home/user/.env
-```
-
-### 3) Create the trigger delegate
+### 2) Create the trigger delegate
 Create a delegate file exporting handlers. Kozen calls the operation-specific handler (e.g., `update`) and then the catch‑all (`default`), if present.
 
 FILE: `/home/user/mytrigger.js`
@@ -151,7 +144,7 @@ export default function (change, tools) {
 
 **Note:** Your trigger file only needs to export the functions for the operations you want to handle (e.g., `insert`, `update`, `delete`, `replace`, etc.). The example shows a `default` handler to capture all events, while `update` is invoked only when `change.operationType === 'update'`. By naming your exports to match MongoDB operation types, you get native filtering without writing a switch‑case or multiple conditionals in a single global handler.
 
-### 4) Create the environment file
+### 3) Create the environment file
 Provide connection details and the path to your delegate file.
 
 FILE: `/home/user/.env`
@@ -167,6 +160,12 @@ KOZEN_TRIGGER_URI=mongodb+srv://user:pass@cluster0.mongodb.net/test?retryWrites=
 
 **Note:** This file is a convenient way to load local environment variables for Kozen without modifying your system configuration. If you prefer, you can define the same variables at the operating system level, and this file will not be required.
 
+### 4) Start the service
+Start Kozen with your environment file. This launches the change stream watcher.
+
+```shell
+npx kozen --action=trigger:start --envFile=/home/user/.env
+```
 
 ### 5) Observe logs
 Confirm startup and see event logs when changes occur in the target collection.
