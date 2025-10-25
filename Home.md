@@ -159,7 +159,6 @@ Explore additional resources and documentation:
 
 - **Official Wiki**: [Kozen Engine Wiki](https://github.com/mongodb-industry-solutions/kozen-engine/wiki)
 - **Reported Issues**: [GitHub Issues](https://github.com/mongodb-industry-solutions/kozen-engine/issues)
-- **Local Documentation**: [Direct Repository - Docs Folder](./docs/README.md)
 
 ---
 
