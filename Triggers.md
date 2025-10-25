@@ -167,6 +167,8 @@ Start Kozen with your environment file. This launches the change stream watcher.
 npx kozen --action=trigger:start --envFile=/home/user/.env
 ```
 
+**Note:** Include the parameter `--envFile=/home/user/.env` only if you want to load local environment variables. If all variables are already set in the global environment, this option is not required.
+
 ### 5) Observe logs
 Confirm startup and see event logs when changes occur in the target collection.
 
