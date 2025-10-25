@@ -29,25 +29,6 @@ npm install @mongodb-solution-assurance/kozen
 
 ---
 
-## 🚀 Quick Usage
-
-Below is an example of quickly using Kozen to deploy a pipeline:
-
-```typescript
-import { IoC, PipelineManager } from "@mongodb-solution-assurance/kozen";
-
-const ioc = new IoC();
-const pipeline = new PipelineManager(ioc);
-
-await pipeline.deploy({
-  template: "atlas.basic",
-  config: "cfg/config.json",
-  action: "deploy",
-});
-```
-
----
-
 ## 📊 Core Concepts
 
 - **Applications**: Build high-level interfaces such as CLI, AI MCP, and REST with Kozen.
@@ -157,6 +138,24 @@ Below is an interaction example using AI MCP, including server setups and enviro
   },
   "inputs": []
 }
+```
+---
+
+## 🚀 Quick Usage in development
+
+Below is an example of quickly using Kozen to deploy a pipeline:
+
+```typescript
+import { IoC, PipelineManager } from "@mongodb-solution-assurance/kozen";
+
+const ioc = new IoC();
+const pipeline = new PipelineManager(ioc);
+
+await pipeline.deploy({
+  template: "atlas.basic",
+  config: "cfg/config.json",
+  action: "deploy",
+});
 ```
 
 ---
