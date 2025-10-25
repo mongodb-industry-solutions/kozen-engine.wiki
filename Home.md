@@ -42,23 +42,6 @@ Kozen enables following Dependency Injection (DI) and Inversion of Control (IoC)
 
 ---
 
-### 🔧 Example Configuration
-
-An example configuration file (`cfg/config.json`) for pipeline execution:
-
-```json
-{
-  "project": "demo",
-  "stack": "dev",
-  "modules": [
-     "load": [ "logger", "secret", "trigger", "pipeline", "template"],
-     "path": "/home/user/kozen/modules"
-  ]
-}
-```
-
----
-
 ## 📦 Multi-Interface Application Development
 
 Kozen empowers developers to create Jenkins-style applications that support CLI, REST, and AI-based interfaces like **AI MCP** for interacting with LLMs. The modular design ensures applications and tools are customizable while remaining straightforward to implement.
@@ -133,6 +116,23 @@ Below is an interaction example using AI MCP, including server setups and enviro
   "inputs": []
 }
 ```
+---
+
+### 🔧 Example Configuration
+
+An example configuration file (`cfg/config.json`) for pipeline execution:
+
+```json
+{
+  "project": "demo",
+  "stack": "dev",
+  "modules": [
+     "load": [ "logger", "secret", "trigger", "pipeline", "template"],
+     "path": "/home/user/kozen/modules"
+  ]
+}
+```
+
 ---
 
 ## 🚀 Quick Usage in development
