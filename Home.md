@@ -26,6 +26,7 @@ Install Kozen via NPM:
 ```bash
 npm install @mongodb-solution-assurance/kozen
 ```
+For better understanding, please read the ['Get-Started' section](https://github.com/mongodb-industry-solutions/kozen-engine/wiki/Get-Started)
 
 ---
 
