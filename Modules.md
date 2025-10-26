@@ -11,7 +11,7 @@ Below is a summary of all the available modules within the Kozen framework:
 
 | **Module**           | **Type**  | **Description**                                                               | **Wiki Link**                                                      |
 |-----------------------|-----------|-------------------------------------------------------------------------------|--------------------------------------------------------------------|
-| MCP AI Tools         | Internal  | AI-powered tools for pipeline optimization                                    | Internal                                          |
+| MCP                  | Internal  | AI-powered tools with Model Context Protocol (MCP) support                    | Internal                                          |
 | CLI                  | Internal  | Command-Line Interface for pipeline execution and management                  | Internal                                          |
 | Secret               | Internal  | Secure storage and retrieval of sensitive data and secrets                    | Internal                                          |
 | Logger               | Internal  | Structured logging for debugging and metrics tracking                         | Internal                                          |
