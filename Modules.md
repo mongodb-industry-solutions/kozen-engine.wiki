@@ -11,11 +11,11 @@ Below is a summary of all the available modules within the Kozen framework:
 
 | **Module**           | **Type**  | **Description**                                                               | **Wiki Link**                                                      |
 |-----------------------|-----------|-------------------------------------------------------------------------------|--------------------------------------------------------------------|
-| MCP                  | Internal  | AI-powered tools with Model Context Protocol (MCP) support                    | Internal                                          |
-| CLI                  | Internal  | Command-Line Interface for pipeline execution and management                  | Internal                                          |
-| Secret               | Internal  | Secure storage and retrieval of sensitive data and secrets                    | Internal                                          |
-| Logger               | Internal  | Structured logging for debugging and metrics tracking                         | Internal                                          |
-| Help (Docs)          | Internal  | Built-in documentation and help module for developer reference                | Internal                                          |
+| MCP                  | Internal  | AI-powered tools with Model Context Protocol (MCP) support                    | -                                          |
+| CLI                  | Internal  | Command-Line Interface for pipeline execution and management                  | -                                          |
+| Secret               | Internal  | Secure storage and retrieval of sensitive data and secrets                    | -                                          |
+| Logger               | Internal  | Structured logging for debugging and metrics tracking                         | -                                          |
+| Help (Docs)          | Internal  | Built-in documentation and help module for developer reference                | -                                          |
 | IAM Rectification    | External  | Identity and Access Management (IAM) rectification tools                      | [Kozen IAM Rectification Wiki](https://github.com/mongodb-industry-solutions/kozen-iam-rectification/wiki) |
 | Trigger Management   | External  | Event-based trigger system for automating pipeline workflows                  | [Kozen Trigger Wiki](https://github.com/mongodb-industry-solutions/kozen-trigger/wiki)                  |
 | Reporting & Analytics| External  | Data collection, reporting, and visualization module                          | [Kozen Report Wiki](https://github.com/mongodb-industry-solutions/kozen-report/wiki)                     |
