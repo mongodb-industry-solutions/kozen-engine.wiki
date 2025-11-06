@@ -2,7 +2,7 @@
 
 **Kozen** is a lightweight Task Execution Framework, designed for creating automation pipelines, versatile tools, and applications. It enables seamless integration with AI-based interfaces like AI MCP, allowing effortless interactions with large language models (LLMs) and traditional automation tools alike. Kozen supports multiple interfaces, including CLI and REST, and provides easy-to-extend mechanisms for building application types based on its robust extension model. As an NPM package, Kozen integrates seamlessly into Node.js environments, offering scalability, extensibility, and simplicity.
 
-![Kozen](https://github.com/mongodb-industry-solutions/kozen-engine/blob/main/docs/images/banner.jpg)
+![](https://github.com/mongodb-industry-solutions/kozen-engine/blob/main/docs/images/banner.jpg)
 
 ## 🎯 Features
 
@@ -32,13 +32,14 @@ For better understanding, please read the ['Get-Started' section](https://github
 
 ## 📊 Core Concepts
 
-- **Applications**: Build high-level interfaces such as CLI, AI MCP, and REST with Kozen.
-- **Modules**: Extend and add functionality via horizontal modules like pipeline orchestration, logging, and more.
-- **Components**: Fine-grained reusable execution units for tasks like IaC provisioning, API communication, and LLM integrations.
+- **Modules**: Extend and add functionality via horizontal modules like pipeline orchestration, logging, and more. Modules play a critical role by internally registering one or more of the following: applications, components, and controllers:
+  - **Applications**: Build high-level interfaces such as CLI, AI MCP, and REST with Kozen.
+  - **Components**: Fine-grained reusable execution units for tasks like IaC provisioning, API communication, and LLM integrations.
+  - **Controllers**: Responsible for handling actions based on the executed application. Controllers are a cornerstone of Kozen, responding to tasks and providing specific functionalities linked to the application's communication interface.
 - **Templates**: Ensure workflows and dependencies are declaratively defined using JSON files.
-- **Shared Utilities**: Out-of-the-box utilities including dependency injection, environment management, logging, and common abstractions.
+- **Shared Utilities**: Out-of-the-box utilities including dependency injection, environment management, logging, and common abstractions, making Kozen ideal for scalable automation and AI-driven applications.
 
-Kozen enables following Dependency Injection (DI) and Inversion of Control (IoC) principles, making it ideal for scalable automation and AI-driven applications.
+For better understanding, please read the ['Introduction' section](https://github.com/mongodb-industry-solutions/kozen-engine/wiki/Introduction)
 
 ---
 
@@ -52,29 +53,7 @@ Below are examples of how to interact with **Kozen** through its **CLI interface
 npx kozen --action=help
 ```
 
-### Run the `list` method from the `template` module/tool
-
-```bash
-npx kozen --action=template:list
-```
-
-### Create the environment file: `/home/user/.env`
-
-```
-MDB_URI=mongodb+srv://user:pass@server/kozen?retryWrites=true&w=majority&appName=MyApp
-MDB_MASTER_KEY=7icW59e/YatIzyuAxXXCkkr4zW6iHcjopV685wCgFr13iqLcJVtptutaSDPHi4Z
-ATLAS_PROJECT_ID=111
-ATLAS_PRIVATE_KEY=111
-ATLAS_PUBLIC_KEY=111
-PULUMI_CONFIG_PASSPHRASE=demo
-KOZEN_LOG_LEVEL=NONE
-```
-
-### Run the `list` method from the `template` module/tool with a static environment file
-
-```bash
-npx kozen --action=template:list --envFile=/home/user/.env
-```
+For better understanding, please read the ['App-CLI' section](https://github.com/mongodb-industry-solutions/kozen-engine/wiki/App-CLI)
 
 ---
 
@@ -82,74 +61,13 @@ npx kozen --action=template:list --envFile=/home/user/.env
 
 **AI MCP (Model Context Protocol)** is an interface for interacting with Kozen and its modules through JSON-based communication protocols.
 
-### Example of AI MCP Configuration
+For better understanding, please read the ['App-MCP' section](https://github.com/mongodb-industry-solutions/kozen-engine/wiki/App-MCP)
 
-Below is an interaction example using AI MCP, including server setups and environment configurations:
-
-```json
-{
-  "servers": {
-    "kozen": {
-      "type": "stdio",
-      "command": "npx",
-      "args": ["-y", "@mongodb-solution-assurance/kozen@latest", "--type=mcp"],
-      "env": {
-        "MDB_URI": "mongodb+srv://user:pass@server/kozen?retryWrites=true&w=majority&appName=MyApp",
-        "MDB_MASTER_KEY": "7icW59e/YatIzyuAxXXCkkr4zW6iHcjopV685wCgFr13iqLcJVtptutaSDPHi4Z",
-        "ATLAS_PROJECT_ID": "111",
-        "ATLAS_PRIVATE_KEY": "111",
-        "ATLAS_PUBLIC_KEY": "111",
-        "PULUMI_CONFIG_PASSPHRASE": "demo",
-        "KOZEN_LOG_LEVEL": "NONE"
-      }
-    }
-  },
-  "inputs": []
-}
-```
----
-
-### 🔧 Example Configuration
-
-An example configuration file (`cfg/config.json`) for pipeline execution:
-
-```json
-{
-  "project": "demo",
-  "stack": "dev",
-  "modules": [
-     "load": [ "logger", "secret", "trigger", "pipeline", "template"],
-     "path": "/home/user/kozen/modules"
-  ]
-}
-```
 ---
 
 ## 📦 Multi-Interface Application Development
 
-Kozen empowers developers to create Jenkins-style applications that support CLI, REST, and AI-based interfaces like **AI MCP** for interacting with LLMs. The modular design ensures applications and tools are customizable while remaining straightforward to implement.
-
-Refer to examples in files like `bin/pipeline.ts` or `bin/kozen.ts` to build CLI applications or explore the extensibility model for REST/MCP interfaces. Import required modules from the following package:
-`@mongodb-solution-assurance/kozen`.
-
----
-
-## 🚀 Quick Usage in development
-
-Below is an example of quickly using Kozen to deploy a pipeline:
-
-```typescript
-import { IoC, PipelineManager } from "@mongodb-solution-assurance/kozen";
-
-const ioc = new IoC();
-const pipeline = new PipelineManager(ioc);
-
-await pipeline.deploy({
-  template: "atlas.basic",
-  config: "cfg/config.json",
-  action: "deploy",
-});
-```
+Kozen empowers developers to build applications that support multiple interfaces, including CLI, REST, and AI-based interfaces such as **AI MCP** for interacting with LLMs and more. Its modular design ensures that applications and tools are both customizable and easy to implement.
 
 ---
 
@@ -157,8 +75,9 @@ await pipeline.deploy({
 
 Explore additional resources and documentation:
 
-- **Official Wiki**: [Kozen Engine Wiki](https://github.com/mongodb-industry-solutions/kozen-engine/wiki)
+- **Official Wiki**: [Kozen Full Documentation](https://github.com/mongodb-industry-solutions/kozen-engine/wiki)
 - **Reported Issues**: [GitHub Issues](https://github.com/mongodb-industry-solutions/kozen-engine/issues)
+- **Next Step**: [Get Started](https://github.com/mongodb-industry-solutions/kozen-engine/wiki/Get-Started)
 
 ---
 
