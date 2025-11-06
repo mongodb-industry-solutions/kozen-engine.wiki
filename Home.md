@@ -19,17 +19,6 @@
 
 ---
 
-## 🏭 Installation
-
-Install Kozen via NPM:
-
-```bash
-npm install @mongodb-solution-assurance/kozen
-```
-For better understanding, please read the ['Get-Started' section](https://github.com/mongodb-industry-solutions/kozen-engine/wiki/Get-Started)
-
----
-
 ## 📊 Core Concepts
 
 - **Modules**: Extend and add functionality via horizontal modules like pipeline orchestration, logging, and more. Modules play a critical role by internally registering one or more of the following: applications, components, and controllers:
@@ -43,11 +32,24 @@ For better understanding, please read the ['Introduction' section](https://githu
 
 ---
 
-## 🖥️ CLI Interactions
+## 🏭 Installation
+
+Install Kozen via NPM:
+
+```bash
+npm install @mongodb-solution-assurance/kozen
+```
+For better understanding, please read the ['Get-Started' section](https://github.com/mongodb-industry-solutions/kozen-engine/wiki/Get-Started)
+
+---
+
+## 📦 Multi-Interface Application Development
+
+Kozen empowers developers to build applications that support multiple interfaces, including CLI, REST, and AI-based interfaces such as **AI MCP** for interacting with LLMs and more. Its modular design ensures that applications and tools are both customizable and easy to implement.
+
+### 🖥️ CLI Interactions
 
 Below are examples of how to interact with **Kozen** through its **CLI interface**:
-
-### General Help Command
 
 ```bash
 npx kozen --action=help
@@ -55,19 +57,14 @@ npx kozen --action=help
 
 For better understanding, please read the ['App-CLI' section](https://github.com/mongodb-industry-solutions/kozen-engine/wiki/App-CLI)
 
----
 
-## 🤖 AI MCP Interactions
+### 🤖 AI MCP Interactions
 
-**AI MCP (Model Context Protocol)** is an interface for interacting with Kozen and its modules through JSON-based communication protocols.
+**MCP (Model Context Protocol)** for Artificial Intelligence Systems is an interface for interacting with Kozen and its modules through JSON-based communication protocols.
 
 For better understanding, please read the ['App-MCP' section](https://github.com/mongodb-industry-solutions/kozen-engine/wiki/App-MCP)
 
----
 
-## 📦 Multi-Interface Application Development
-
-Kozen empowers developers to build applications that support multiple interfaces, including CLI, REST, and AI-based interfaces such as **AI MCP** for interacting with LLMs and more. Its modular design ensures that applications and tools are both customizable and easy to implement.
 
 ---
 
