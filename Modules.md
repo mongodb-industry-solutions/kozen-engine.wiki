@@ -11,16 +11,16 @@ Below is a summary of all the available modules within the Kozen framework:
 
 | **Module**           | **Type**  | **Description**                                                               | **Wiki Link**                                                      |
 |-----------------------|-----------|-------------------------------------------------------------------------------|--------------------------------------------------------------------|
+| Help (Docs)          | Internal  | Built-in documentation and help module for developer reference                | -                                          |
 | MCP                  | Internal  | AI-powered tools with Model Context Protocol (MCP) support                    | -                                          |
 | CLI                  | Internal  | Command-Line Interface for pipeline execution and management                  | -                                          |
-| Secret               | Internal  | Secure storage and retrieval of sensitive data and secrets                    | -                                          |
-| Logger               | Internal  | Structured logging for debugging and metrics tracking                         | -                                          |
-| Help (Docs)          | Internal  | Built-in documentation and help module for developer reference                | -                                          |
-| IAM Rectification    | External  | Identity and Access Management (IAM) rectification tools                      | [Kozen IAM Rectification Wiki](https://github.com/mongodb-industry-solutions/kozen-iam-rectification/wiki) |
-| Trigger Management   | External  | Event-based trigger system for automating pipeline workflows                  | [Kozen Trigger Wiki](https://github.com/mongodb-industry-solutions/kozen-trigger/wiki)                  |
-| Reporting & Analytics| External  | Data collection, reporting, and visualization module                          | [Kozen Report Wiki](https://github.com/mongodb-industry-solutions/kozen-report/wiki)                     |
-| Template System      | External  | JSON template creation and validation system                                  | [Kozen Template Wiki](https://github.com/mongodb-industry-solutions/kozen-template/wiki)                 |
-| Pipeline Engine      | External  | The core pipeline execution and management framework                          | [Kozen Pipeline Wiki](https://github.com/mongodb-industry-solutions/kozen-pipeline/wiki)                 |
+| Logger               | Internal  | Structured logging for debugging and metrics tracking                         | [Logger Wiki](https://github.com/mongodb-industry-solutions/kozen-engine/wiki/Logger)                                         |
+| Secret               | External  | Secure storage and retrieval of sensitive data and secrets                    | [Secret Manager Wiki](https://github.com/mongodb-industry-solutions/kozen-secret/wiki)                                        |
+| IAM Rectification    | External  | Identity and Access Management (IAM) rectification tools                      | [IAM Rectification Wiki](https://github.com/mongodb-industry-solutions/kozen-iam-rectification/wiki) |
+| Trigger Management   | External  | Event-based trigger system for automating pipeline workflows                  | [Trigger Wiki](https://github.com/mongodb-industry-solutions/kozen-trigger/wiki)                  |
+| Reporting & Analytics| External  | Data collection, reporting, and visualization module                          | [Report Wiki](https://github.com/mongodb-industry-solutions/kozen-report/wiki)                     |
+| Template System      | External  | JSON template creation and validation system                                  | [Template Wiki](https://github.com/mongodb-industry-solutions/kozen-template/wiki)                 |
+| Pipeline Engine      | External  | The core pipeline execution and management framework                          | [Pipeline Wiki](https://github.com/mongodb-industry-solutions/kozen-pipeline/wiki)                 |
 
 ---
 ---
