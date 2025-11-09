@@ -11,6 +11,7 @@ Below is a summary of all the available modules within the Kozen framework:
 
 | **Module**           | **Type**  | **Description**                                                               | **Wiki Link**                                                      |
 |-----------------------|-----------|-------------------------------------------------------------------------------|--------------------------------------------------------------------|
+| Assistant            | Internal  | Inversion of Control (IoC) container support                                  | [IoC interface](https://github.com/mongodb-industry-solutions/kozen-engine/wiki/Assistant)  |
 | MCP                  | Internal  | AI-powered tools with Model Context Protocol (MCP) support                    | [MCP interface](https://github.com/mongodb-industry-solutions/kozen-engine/wiki/App-MCP)  |
 | CLI                  | Internal  | Command-Line Interface for pipeline execution and management                  | [CLI interface](https://github.com/mongodb-industry-solutions/kozen-engine/wiki/App-CLI)                                          |
 | Logger               | Internal  | Structured logging for debugging and metrics tracking                         | [Logger Wiki](https://github.com/mongodb-industry-solutions/kozen-engine/wiki/Logger)                                         |
