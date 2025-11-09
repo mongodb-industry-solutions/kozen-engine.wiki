@@ -904,4 +904,4 @@ This comprehensive guide ensures that Kozen Engine remains extensible, maintaina
 
 ---
 
-← Previous: [Logger](@https://github.com/mongodb-industry-solutions/kozen-engine/wiki/Logger) | Next: —
+← Previous: [Logger](https://github.com/mongodb-industry-solutions/kozen-engine/wiki/Logger) | Next: —

@@ -795,4 +795,4 @@ This comprehensive configuration system provides the flexibility to create power
 
 ---
 
-← Previous: [Get-Started](@https://github.com/mongodb-industry-solutions/kozen-engine/wiki/Get-Started) | Next: [Modules](@https://github.com/mongodb-industry-solutions/kozen-engine/wiki/Modules)
+← Previous: [Get-Started](https://github.com/mongodb-industry-solutions/kozen-engine/wiki/Get-Started) | Next: [Modules](https://github.com/mongodb-industry-solutions/kozen-engine/wiki/Modules)
