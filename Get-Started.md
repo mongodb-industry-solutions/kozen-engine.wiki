@@ -204,10 +204,6 @@ Implementing the practices shared in this guide will help you unlock the full po
 
 ---
 
-**Next Step**: [Configuration](https://github.com/mongodb-industry-solutions/kozen-engine/wiki/Configuration)
-
----
-
 **Happy coding with Kozen by MongoDB Solution Assurance Team! 🎯**
 
 ---
