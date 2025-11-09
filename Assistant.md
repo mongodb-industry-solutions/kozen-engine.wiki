@@ -306,5 +306,5 @@ this.assistant && (this.logger = await this.assistant.resolve<ILogger>('logger:s
 
 ---
 
-← Previous: [App-MCP](https://github.com/mongodb-industry-solutions/kozen-engine/wiki/App-MCP) | Next: [Logger](https://github.com/mongodb-industry-solutions/kozen-engine/wiki/Logger)
+← Previous: [App-MCP](https://github.com/mongodb-industry-solutions/kozen-engine/wiki/App-MCP) | Next: [Logger](https://github.com/mongodb-industry-solutions/kozen-engine/wiki/Logger) →
 

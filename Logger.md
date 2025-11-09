@@ -242,4 +242,4 @@ Kozen Logger gives you robust, structured logging with zero‑friction configura
 
 ---
 
-← Previous: [Assistant](https://github.com/mongodb-industry-solutions/kozen-engine/wiki/Assistant) | Next: [Contributing](https://github.com/mongodb-industry-solutions/kozen-engine/wiki/Contributing)
+← Previous: [Assistant](https://github.com/mongodb-industry-solutions/kozen-engine/wiki/Assistant) | Next: [Contributing](https://github.com/mongodb-industry-solutions/kozen-engine/wiki/Contributing) →

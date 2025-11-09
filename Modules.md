@@ -216,4 +216,4 @@ Kozen Framework provides the foundation for **automation enthusiasts** and **Dev
 
 ---
 
-← Previous: [Configuration](https://github.com/mongodb-industry-solutions/kozen-engine/wiki/Configuration) | Next: [Application CLI](https://github.com/mongodb-industry-solutions/kozen-engine/wiki/App-CLI)
+← Previous: [Configuration](https://github.com/mongodb-industry-solutions/kozen-engine/wiki/Configuration) | Next: [Application CLI](https://github.com/mongodb-industry-solutions/kozen-engine/wiki/App-CLI) →

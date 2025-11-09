@@ -208,4 +208,4 @@ Implementing the practices shared in this guide will help you unlock the full po
 
 ---
 
-← Previous: [Introduction](https://github.com/mongodb-industry-solutions/kozen-engine/wiki/Introduction) | Next: [Configuration](https://github.com/mongodb-industry-solutions/kozen-engine/wiki/Configuration)
+← Previous: [Introduction](https://github.com/mongodb-industry-solutions/kozen-engine/wiki/Introduction) | Next: [Configuration](https://github.com/mongodb-industry-solutions/kozen-engine/wiki/Configuration) →
