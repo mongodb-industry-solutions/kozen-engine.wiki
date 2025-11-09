@@ -1,4 +1,4 @@
-# Kozen Framework Modules 📦
+# 📦 Kozen Framework Modules 
 
 The **Kozen Framework** is a powerful and modular ecosystem designed to simplify automation workflows, infrastructure management, testing, and reporting. It leverages a framework-based architecture divided into **internal modules** and **external modules** that provide extensible functionality for dynamic and custom workflows.
 
