@@ -900,4 +900,8 @@ This comprehensive guide ensures that Kozen Engine remains extensible, maintaina
 
 **📚 Related Documentation:**
 
-- [Configuration Guide](https://github.com/mongodb-industry-solutions/kozen-engine/wiki/Config) - For environment and service configuration
+- [Configuration Guide](https://github.com/mongodb-industry-solutions/kozen-engine/wiki/Configuration) - For environment and service configuration
+
+---
+
+← Previous: [Logger](@https://github.com/mongodb-industry-solutions/kozen-engine/wiki/Logger) | Next: —

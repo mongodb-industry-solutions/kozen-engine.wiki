@@ -33,3 +33,5 @@ npx kozen --action=template:list --envFile=/home/user/.env
 ```
 
 ---
+
+← Previous: [Modules](@https://github.com/mongodb-industry-solutions/kozen-engine/wiki/Modules) | Next: [App-MCP](@https://github.com/mongodb-industry-solutions/kozen-engine/wiki/App-MCP)

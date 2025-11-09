@@ -792,3 +792,7 @@ LOG_LEVEL=warn
 **📚 For deployment and production configuration, see [docs/deployment.md](./deployment.md)**
 
 This comprehensive configuration system provides the flexibility to create powerful, maintainable pipelines while ensuring security and performance best practices across different environments and deployment scenarios.
+
+---
+
+← Previous: [Get-Started](@https://github.com/mongodb-industry-solutions/kozen-engine/wiki/Get-Started) | Next: [Modules](@https://github.com/mongodb-industry-solutions/kozen-engine/wiki/Modules)

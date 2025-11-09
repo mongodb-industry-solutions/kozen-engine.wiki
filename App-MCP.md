@@ -27,3 +27,7 @@ Below is an interaction example using AI MCP, including server setups and enviro
   "inputs": []
 }
 ```
+
+---
+
+← Previous: [App-CLI](@https://github.com/mongodb-industry-solutions/kozen-engine/wiki/App-CLI) | Next: [Assistant](@https://github.com/mongodb-industry-solutions/kozen-engine/wiki/Assistant)

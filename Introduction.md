@@ -50,3 +50,7 @@ Other modules can extend the pipeline functionality by contributing additional c
 ### 🚀 Built for Scalability
 
 Kozen adheres to **Dependency Injection (DI)** and **Inversion of Control (IoC)** principles 🏗️, making it ideal for scalable automation and AI-driven applications. It is **more than a simple app**; Kozen is a **framework** designed to evolve with your needs, allowing you to create, extend, and manage applications efficiently in a growing ecosystem 🌟.
+
+---
+
+← Previous: [Home](@https://github.com/mongodb-industry-solutions/kozen-engine/wiki/Home) | Next: [Get-Started](@https://github.com/mongodb-industry-solutions/kozen-engine/wiki/Get-Started)

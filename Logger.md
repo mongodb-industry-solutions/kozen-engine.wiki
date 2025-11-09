@@ -240,3 +240,6 @@ This enables seamless wiring in Kozen’s modular architecture and makes the Log
 Kozen Logger gives you robust, structured logging with zero‑friction configuration. Whether you need developer‑friendly console logs or pipeline‑ready JSON shipped to MongoDB, the module adapts—so you can observe, troubleshoot, and scale with confidence.
 
 
+---
+
+← Previous: [Assistant](@https://github.com/mongodb-industry-solutions/kozen-engine/wiki/Assistant) | Next: [Contributing](@https://github.com/mongodb-industry-solutions/kozen-engine/wiki/Contributing)
