@@ -487,7 +487,7 @@ PULUMI_ORG=your-organization
 MDB_URI=mongodb://localhost:27017/kozen-data
 
 # MongoDB Atlas (alternative)
-MONGODB_ATLAS_URI=mongodb+srv://user:pass@cluster.mongodb.net/kozen
+MONGODB_ATLAS_URI=mongodb+srv://<user>:<pass>@<cluster>/<database>
 ```
 
 #### Component-Specific Configuration
