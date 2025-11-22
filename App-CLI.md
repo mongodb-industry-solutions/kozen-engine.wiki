@@ -84,6 +84,8 @@ Kozen is also compatible with **Bun** and **Deno**, providing flexibility for JS
    deno run --allow-env --allow-read --allow-net npm:@kozen/engine --action=help
    ```
 
+For a better understanding of the support for JavaScript/TypeScript runtime environments, refer to the [Installation section](https://github.com/mongodb-industry-solutions/kozen-engine/wiki/Get-Started).
+
 ---
 
 ## 📦 Loading Kozen Modules
