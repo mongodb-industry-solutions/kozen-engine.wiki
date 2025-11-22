@@ -47,7 +47,7 @@ Key CLI flags:
 Use the `LoggerService` for dual output (console + MongoDB) via a hybrid processor.
 
 ```ts
-import { ILogLevel, LoggerService } from "@mongodb-solution-assurance/kozen";
+import { ILogLevel, LoggerService } from "@kozen/engine";
 
 // Default setup (honors environment overrides)
 const logger = new LoggerService();

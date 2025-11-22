@@ -12,7 +12,7 @@ Below is an interaction example using AI MCP, including server setups and enviro
     "kozen": {
       "type": "stdio",
       "command": "npx",
-      "args": ["-y", "@mongodb-solution-assurance/kozen@latest", "--type=mcp"],
+      "args": ["-y", "@kozen/engine@latest", "--type=mcp"],
       "env": {
         "MDB_URI": "mongodb+srv://<user>:<pass>@<cluster>/<database>?retryWrites=true&w=majority&appName=<app>",
         "MDB_MASTER_KEY": "iHcjopV685wCgFr13iqLcJVtptutaSDPHi4Z",

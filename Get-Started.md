@@ -45,7 +45,7 @@ Global installation makes Kozen available system-wide, so you can use it across 
 
 1. Install Kozen globally:
    ```bash
-   npm install -g @mongodb-solution-assurance/kozen
+   npm install -g @kozen/engine
    ```
 
 2. Common commands after installation:
@@ -79,7 +79,7 @@ Local installation allows per-project control, enabling you to manage specific v
 
 2. **Install Kozen locally**:
    ```bash
-   npm install @mongodb-solution-assurance/kozen
+   npm install @kozen/engine
    ```
 
 3. Run Kozen locally using `npx`:
@@ -121,13 +121,13 @@ Just like with Node.js, a global installation of Kozen ensures access across you
 
 1. Install Kozen globally using Bun:
    ```bash
-   bun add -g @mongodb-solution-assurance/kozen
+   bun add -g @kozen/engine
    ```
 
 2. Run Kozen globally with Bun:
    - **Start the `trigger` tool using an environment file**:
      ```bash
-     bun x @mongodb-solution-assurance/kozen --action=trigger:start --envFile=/home/user/.env
+     bun x @kozen/engine --action=trigger:start --envFile=/home/user/.env
      ```
 
 This setup allows consistent execution of Kozen across multiple projects.
@@ -145,13 +145,13 @@ Local installation with Bun provides the flexibility of managing dependencies pe
 
 2. **Install Kozen locally**:
    ```bash
-   bun add @mongodb-solution-assurance/kozen
+   bun add @kozen/engine
    ```
 
 3. Run Kozen locally using Bun:
    - **Start the `trigger` tool using the environment file**:
      ```bash
-     bun x @mongodb-solution-assurance/kozen --action=trigger:start --envFile=/home/user/.env
+     bun x @kozen/engine --action=trigger:start --envFile=/home/user/.env
      ```
 
 **Note:** Local installation in Bun is ideal for workflows that prioritize isolated dependency management.
