@@ -7,7 +7,8 @@
 ## 🎯 Features
 
 - **Config-Driven Pipelines**: Design and deploy pipelines using JSON templates (`cfg/templates/*.json`).
-- **IaC Orchestration**: Include pluggable infrastructure-as-code (IaC) managers such as Pulumi and Terraform.
+- **IaC Orchestration**: Support for Infrastructure as Code (IaC) tools such as Pulumi and Terraform.
+- **CaC Orchestration**: Support for managing Configurations/Changes as Code (CaC).
 - **Flexible Application Development**: Create automation tools and applications that export via **AI MCP**, enabling intuitive interactions with **LLMs**.
 - **Comprehensive Test Execution**: Execute end-to-end tests, integration tests, and performance workflows.
 - **Extensible Components**: Use dependency injection (DI) and inversion of control (IoC) for extending and customizing Kozen.
@@ -39,6 +40,7 @@ Install Kozen via NPM:
 ```bash
 npm install @kozen/engine
 ```
+
 For better understanding, please read the ['Get-Started' section](https://github.com/mongodb-industry-solutions/kozen-engine/wiki/Get-Started)
 
 ---
@@ -57,19 +59,18 @@ npx kozen --action=help
 
 For better understanding, please read the ['App-CLI' section](https://github.com/mongodb-industry-solutions/kozen-engine/wiki/App-CLI)
 
-
 ### 🤖 AI MCP Interactions
 
 **MCP (Model Context Protocol)** for Artificial Intelligence Systems is an interface for interacting with Kozen and its modules through JSON-based communication protocols.
 
 For better understanding, please read the ['App-MCP' section](https://github.com/mongodb-industry-solutions/kozen-engine/wiki/App-MCP). To avoid confusion, it is recommended to review the license and the "[Disclaimer and Usage Policy](https://github.com/mongodb-industry-solutions/kozen-engine/wiki/POLICY)" section.
 
-
 ---
 
 ## 📚 Documentation
 
 Explore additional resources and documentation:
+
 - [Disclaimer and Usage Policy](https://github.com/mongodb-industry-solutions/kozen-engine/wiki/POLICY)
 - [How to Contribute to Kozen Ecosystem](https://github.com/mongodb-industry-solutions/kozen-engine/wiki/Contribute)
 - [Official Wiki Documentation](https://github.com/mongodb-industry-solutions/kozen-engine/wiki)
