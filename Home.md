@@ -71,6 +71,7 @@ For better understanding, please read the ['App-MCP' section](https://github.com
 
 Explore additional resources and documentation:
 - [Disclaimer and Usage Policy](https://github.com/mongodb-industry-solutions/kozen-engine/wiki/POLICY)
+- [How to Contribute to Kozen Ecosystem](https://github.com/mongodb-industry-solutions/kozen-engine/wiki/Contribute)
 - [Official Wiki Documentation](https://github.com/mongodb-industry-solutions/kozen-engine/wiki)
 - [Kozen through DeepWiki](https://deepwiki.com/mongodb-industry-solutions/kozen-engine)
 - [GitHub Reported Issues](https://github.com/mongodb-industry-solutions/kozen-engine/issues)
