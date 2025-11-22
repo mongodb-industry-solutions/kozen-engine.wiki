@@ -1,4 +1,4 @@
-# Kozen Task Execution Framework Disclaimer and Usage Policy
+# Kozen Disclaimer and Usage Policy
 
 Welcome to **Kozen**, an initiative developed by the Solution Assurance team at MongoDB to streamline and automate various tasks, including testing, Infrastructure as Code (IaC), and Configuration/Changes as Code (CaC) validations for third-party solutions integrating with MongoDB. While rooted in our team's internal automation efforts, Kozen has evolved into a broadly applicable framework that promotes best practices and inspires innovation in MongoDB projects and beyond.
 
